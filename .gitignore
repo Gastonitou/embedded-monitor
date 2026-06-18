@@ -1,0 +1,13 @@
+# Binaries
+embedded-monitor
+*.o
+
+# Build artifacts
+*.csv
+*.db
+*.db-wal
+*.db-shm
+
+# IDE
+.vscode/
+.idea/
